@@ -41,12 +41,12 @@ Welcome to the documentation wiki!
     * [Kafka](https://kafka.apache.org/documentation)
 * Face Finder
     * [Flask](http://flask.pocoo.org/docs/0.12/)
-    * OpenCV
-        * Template Matching
-        * Face Finding
-    * Python-redis
+    * [OpenCV](https://opencv-python-tutroals.readthedocs.io/en/latest/py_tutorials/py_tutorials.html)
+        * [Template Matching](http://opencv-python-tutroals.readthedocs.io/en/latest/py_tutorials/py_imgproc/py_template_matching/py_template_matching.html)
+        * [Face Finding](http://opencv-python-tutroals.readthedocs.io/en/latest/py_tutorials/py_objdetect/py_face_detection/py_face_detection.html)
+    * [Python-redis](https://pypi.python.org/pypi/redis)
 * Face Store
-    * Redis
+    * [Redis](https://redis.io/documentation)
 
 
 

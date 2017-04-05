@@ -23,24 +23,24 @@ Welcome to the documentation wiki!
 
 ### Quick Libraries
 * Client 
-    * EmberJS
-    * AngularJS
-    * Bootstrap4
-    * Google Maps Plugin
+    * [EmberJS](https://emberjs.com/api/)
+    * [AngularJS](https://angular.io/docs/ts/latest/)
+    * [Bootstrap4](http://getbootstrap.com/components/)
+    * [Google Maps Plugin](https://developers.google.com/maps/documentation/embed/guide)
 * Image Server
-    * NodeJS
-    * ExpressJS
-    * Mongoose
-    * Amazon S3 sdk
-    * Kafka Driver
-    * EXIF Image Data
+    * [NodeJS](https://nodejs.org/dist/latest-v6.x/docs/api/)
+    * [ExpressJS](https://expressjs.com/en/4x/api.html)
+    * [Mongoose](http://mongoosejs.com/docs/guide.html)
+    * [Amazon S3 sdk](https://aws.amazon.com/sdk-for-node-js/)
+    * [Kafka Driver](https://www.npmjs.com/package/kafka-node)
+    * [EXIF Image Data](https://github.com/gomfunkel/node-exif)
 * Image DB
-    * MongoDB
-    * NoSQL
+    * [MongoDB](https://docs.mongodb.com/)
+    * [NoSQL](https://github.com/ramnes/awesome-mongodb)
 * Message Queue
-    * Kafka
+    * [Kafka](https://kafka.apache.org/documentation)
 * Face Finder
-    * Flask
+    * [Flask](http://flask.pocoo.org/docs/0.12/)
     * OpenCV
         * Template Matching
         * Face Finding

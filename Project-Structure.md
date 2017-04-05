@@ -1,5 +1,8 @@
 ## Description
-    The goal of this project is to create a full stack application that can store and retrieve photos. There is a lot we can do with this concept. We should aim to work on this project in iterations, with the first one being sufficient enough to present to class. 
+---
+The goal of this project is to create a full stack application that can store and retrieve photos. There is a lot we
+can do with this concept. We should aim to work on this project in iterations, with the first one being sufficient enough
+to present to class. 
 
 ### Iteration 1
 
@@ -28,6 +31,7 @@
     * Show dot-map of where a users pictures are from
     * Add functionality to view pictures by location
     * Add functionality to view map location by picture
+    * Add time line functionality
 * Server Side
     * Add Routes to grab photos by location
     * Create Kafka Server
@@ -38,5 +42,11 @@
         * Install OpenCV
         * Store `face-count` in Redis
 
+
 ### Iteration 3
 
+* Client Side
+    * Build view to find photos by face
+    * Show list of thumbnails
+    * Add filter on face functionality
+* Server Side

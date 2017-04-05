@@ -14,12 +14,14 @@ Welcome to the documentation wiki!
     * EmberJS
     * AngularJS
     * Bootstrap4
+    * Google Maps Plugin
 * Image Server
     * NodeJS
     * ExpressJS
     * Mongoose
     * Amazon S3 sdk
     * Kafka Driver
+    * EXIF Image Data
 * Image DB
     * MongoDB
     * NoSQL

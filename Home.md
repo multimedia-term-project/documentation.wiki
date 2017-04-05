@@ -8,6 +8,18 @@ Welcome to the documentation wiki!
 * Face Finder
 
 ### Best Practices
+* Keep Master Clean ( i.e. Do not push breaking changes to master)
+* Merge branched into Test. Then merge test into master when a feature is done.
+* Issue specific branch names.
+    * Branch names should follow pattern: `issue<issue #>-<issue description>` (ex: `issue32-sendPicturesToS3`)
+    * For hot fixes branch name should follow pattern: `issueX-<hotfix description>` (ex: `issueX-removeReturn`)
+    * Hot fixes are quick changes where the overhead of creating an issue is too much
+* Special Branches:
+    * Master - Master is reserved for the latest full features only
+        * Do *NOT* push breaking changes to `master`
+    * Test - area for dev work. Used for working on different features
+    * FeatureV# - Used to store previous working features. Where # is the feature number
+        * After merging to `master`, `git checkout -b featureV#` to save working versions
 
 ### Quick Libraries
 * Client 

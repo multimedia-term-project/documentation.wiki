@@ -1,7 +1,7 @@
 Welcome to the documentation wiki!
 ---
 ### You can find more information here:
-* Project Structure
+* [Project Structure](project-structure)
 * Client Requirements
 * Image Server
 * Image DB Schema

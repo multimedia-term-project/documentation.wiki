@@ -54,3 +54,5 @@ to present to class.
     * Create Face Tag in Mongo
     * Implement Functionality to find faces in pictures with OpenCV, then auto tag them
     * Implement functionality to find pictures by face tag
+
+### Architecture of Last Iteration

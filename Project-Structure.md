@@ -50,3 +50,7 @@ to present to class.
     * Show list of thumbnails
     * Add filter on face functionality
 * Server Side
+    * Use OpenCV to find and store faces for users
+    * Create Face Tag in Mongo
+    * Implement Functionality to find faces in pictures with OpenCV, then auto tag them
+    * Implement functionality to find pictures by face tag
